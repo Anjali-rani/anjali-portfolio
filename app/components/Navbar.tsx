@@ -38,7 +38,7 @@ export default function Navbar() {
           className="text-xs font-mono truncate text-center"
           style={{ color: "#22d3ee" }}
         >
-          {time} (GMT+5:30) Bihar Sharif, India
+          {time} (GMT+5:30) Pune, India
         </span>
       </div>
 

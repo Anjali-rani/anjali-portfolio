@@ -2,26 +2,8 @@ import Link from "next/link";
 
 const socialLinks = [
   {
-    label: "GitHub",
-    href: "https://github.com/ArpitKrSingh7",
-    icon: (
-      <svg viewBox="0 0 24 24" fill="currentColor" className="w-5 h-5">
-        <path d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.531 1.032 1.531 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0112 6.844c.85.004 1.705.115 2.504.337 1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.019 10.019 0 0022 12.017C22 6.484 17.522 2 12 2z" />
-      </svg>
-    ),
-  },
-  {
-    label: "X",
-    href: "https://x.com/ArpitKrSingh7",
-    icon: (
-      <svg viewBox="0 0 24 24" fill="currentColor" className="w-5 h-5">
-        <path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z" />
-      </svg>
-    ),
-  },
-  {
     label: "LinkedIn",
-    href: "https://www.linkedin.com/in/arpit-kumar-singh-aks100606",
+    href: "#",
     icon: (
       <svg viewBox="0 0 24 24" fill="currentColor" className="w-5 h-5">
         <path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 01-2.063-2.065 2.064 2.064 0 112.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z" />
@@ -29,20 +11,11 @@ const socialLinks = [
     ),
   },
   {
-    label: "Cal",
-    href: "https://cal.com/",
+    label: "YouTube",
+    href: "#",
     icon: (
-      <svg
-        viewBox="0 0 24 24"
-        fill="none"
-        stroke="currentColor"
-        strokeWidth="2"
-        className="w-5 h-5"
-      >
-        <rect x="3" y="4" width="18" height="18" rx="2" ry="2" />
-        <line x1="16" y1="2" x2="16" y2="6" />
-        <line x1="8" y1="2" x2="8" y2="6" />
-        <line x1="3" y1="10" x2="21" y2="10" />
+      <svg viewBox="0 0 24 24" fill="currentColor" className="w-5 h-5">
+         <path d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"/>
       </svg>
     ),
   },
@@ -77,7 +50,7 @@ export default function Intro() {
             {/* Taller Portrait Aspect Ratio applied here */}
             <div className="w-20 h-28 sm:w-20 sm:h-28 rounded-lg flex-shrink-0 overflow-hidden bg-[#1a1a1a]">
               <img
-                src="iiitdm_Card.jpeg"
+                src="Anjaliphoto.jpg"
                 alt="Profile"
                 className="w-full h-full object-cover"
               />
@@ -86,18 +59,16 @@ export default function Intro() {
             <div className="space-y-1.5 min-w-0 pt-1">
               <div className="flex items-center gap-2.5 flex-wrap">
                 <h1 className="text-xl font-bold text-white tracking-wide">
-                  Arpit
+                  Anjali Rani
                 </h1>
-                {/* Updated Blue Remote Badge with indicator dot */}
                 <span className="text-[10px] px-2 py-0.5 rounded-full font-medium bg-blue-500/10 text-blue-400 border border-blue-500/20 flex items-center gap-1.5">
                   <span className="w-1 h-1 rounded-full bg-blue-400"></span>
-                  Remote
+                  Pune, MH
                 </span>
               </div>
 
-              {/* Converted back to plain text from badge */}
               <div className="text-sm text-white/60 font-medium">
-                Full-Stack & GenAI Engineer
+                RPA Developer & Scrum Master
               </div>
 
               <div className="flex items-center gap-1.5 text-sm text-white/45 truncate mt-1">
@@ -112,10 +83,10 @@ export default function Intro() {
                   <polyline points="22,6 12,13 2,6" />
                 </svg>
                 <a
-                  href="mailto:arpit@example.com"
+                  href="mailto:anjalirani009@gmail.com"
                   className="hover:text-white transition-colors truncate"
                 >
-                  arpit@example.com
+                  anjalirani009@gmail.com
                 </a>
               </div>
             </div>
@@ -129,7 +100,6 @@ export default function Intro() {
                 target="_blank"
                 rel="noopener noreferrer"
                 title={s.label}
-                // Conditionally applying the yellow glow ONLY to the Resume icon
                 className={`transition-all duration-200 ${
                   s.label === "Resume"
                     ? "text-yellow-500 hover:text-yellow-400 drop-shadow-[0_0_8px_rgba(234,179,8,0.6)]"
@@ -147,28 +117,27 @@ export default function Intro() {
         <div className="space-y-3 text-sm leading-relaxed text-white/70">
           <p>
             Hi, I&apos;m{" "}
-            <strong className="text-white font-semibold">Arpit</strong>, a
-            full-stack & GenAI engineer from <span>🇮🇳</span> India.
+            <strong className="text-white font-semibold">Anjali</strong>, an
+            RPA Developer and Scrum Master with 5+ years of experience based in <span>🇮🇳</span> Pune, Maharashtra.
           </p>
           <p>
-            I build end-to-end products that{" "}
+            I build scalable automation solutions and lead Agile teams to drive operational efficiency. From{" "}
             <strong className="text-white font-semibold">
-              scale and ship on time
-            </strong>
-            . From RAG pipelines to production web platforms, I craft systems
-            that just work.
+              UiPath and Power Automate
+            </strong>{" "}
+            to Python scripts and Azure Cognitive Services, I focus on improving system performance and maximizing business value through disciplined execution.
           </p>
           <p>
             You can reach me on{" "}
             <a
-              href="https://x.com/"
+              href="#"
               className="text-white hover:underline transition-colors"
             >
-              <strong className="font-semibold">𝕏 DMs</strong>
+              <strong className="font-semibold">LinkedIn</strong>
             </a>{" "}
-            or{" "}
+            or via{" "}
             <a
-              href="mailto:arpit@example.com"
+              href="mailto:anjalirani009@gmail.com"
               className="text-white hover:underline transition-colors"
             >
               <strong className="font-semibold">Email</strong>
