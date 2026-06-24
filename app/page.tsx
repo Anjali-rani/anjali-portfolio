@@ -1,5 +1,6 @@
 import Navbar from "./components/Navbar";
 import Intro from "./components/Intro";
+import Experience from "./components/Experience";
 import TechStack from "./components/TechStack";
 import Projects from "./components/Projects";
 import Certifications from "./components/Certifications";
@@ -16,6 +17,7 @@ export default function Home() {
       <Navbar />
       <div className="flex flex-col gap-4 pb-10">
         <Intro />
+        <Experience />
         <TechStack />
         <Projects />
         <Certifications />

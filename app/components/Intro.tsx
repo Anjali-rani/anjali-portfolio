@@ -15,7 +15,7 @@ const socialLinks = [
     href: "https://www.youtube.com/@roboticprocessautomation7129",
     icon: (
       <svg viewBox="0 0 24 24" fill="currentColor" className="w-5 h-5">
-         <path d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"/>
+        <path d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z" />
       </svg>
     ),
   },
@@ -74,23 +74,46 @@ export default function Intro() {
                 RPA Developer & Scrum Master
               </div>
 
-              <div className="flex items-center gap-1.5 text-sm text-white/45 truncate mt-1">
-                <svg
-                  viewBox="0 0 24 24"
-                  fill="none"
-                  stroke="currentColor"
-                  strokeWidth="2"
-                  className="w-3.5 h-3.5 flex-shrink-0"
-                >
-                  <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z" />
-                  <polyline points="22,6 12,13 2,6" />
-                </svg>
-                <a
-                  href="mailto:anjalirani009@gmail.com"
-                  className="hover:text-white transition-colors truncate"
-                >
-                  anjalirani009@gmail.com
-                </a>
+              <div className="flex flex-col gap-1 mt-1.5">
+                <div className="flex items-center gap-1.5 text-sm text-white/45 truncate">
+                  <svg
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    strokeWidth="2"
+                    className="w-3.5 h-3.5 flex-shrink-0"
+                  >
+                    <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z" />
+                    <polyline points="22,6 12,13 2,6" />
+                  </svg>
+                  <a
+                    href="mailto:anjalirani009@gmail.com"
+                    className="hover:text-white transition-colors truncate"
+                  >
+                    anjalirani009@gmail.com
+                  </a>
+                </div>
+                <div className="flex items-center gap-1.5 text-sm text-white/45 truncate">
+                  <svg
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    strokeWidth="2"
+                    className="w-3.5 h-3.5 flex-shrink-0"
+                  >
+                    <path
+                      strokeLinecap="round"
+                      strokeLinejoin="round"
+                      d="M2.25 6.75c0 8.284 6.716 15 15 15h2.25a2.25 2.25 0 002.25-2.25v-1.372c0-.516-.351-.966-.852-1.091l-4.423-1.106c-.44-.11-.902.055-1.173.417l-.97 1.293c-2.896-1.596-5.48-4.18-7.076-7.076l1.293-.97c.362-.271.527-.733.417-1.173L6.963 3.102a1.125 1.125 0 00-1.091-.852H4.5A2.25 2.25 0 002.25 4.5v2.25z"
+                    />
+                  </svg>
+                  <a
+                    href="tel:+919867289017"
+                    className="hover:text-white transition-colors truncate"
+                  >
+                    +91 98672 89017
+                  </a>
+                </div>
               </div>
             </div>
           </div>
@@ -120,15 +143,19 @@ export default function Intro() {
         <div className="space-y-3 text-sm leading-relaxed text-white/70">
           <p>
             Hi, I&apos;m{" "}
-            <strong className="text-white font-semibold">Anjali</strong>, an
-            RPA Developer and Scrum Master with 5+ years of experience based in <span>🇮🇳</span> Pune, Maharashtra.
+            <strong className="text-white font-semibold">Anjali</strong>, an RPA
+            Developer and Scrum Master with 5+ years of experience based in{" "}
+            <span>🇮🇳</span> Pune, Maharashtra.
           </p>
           <p>
-            I build scalable automation solutions and lead Agile teams to drive operational efficiency. From{" "}
+            I build scalable automation solutions and lead Agile teams to drive
+            operational efficiency. From{" "}
             <strong className="text-white font-semibold">
               UiPath and Power Automate
             </strong>{" "}
-            to Python scripts and Azure Cognitive Services, I focus on improving system performance and maximizing business value through disciplined execution.
+            to Python scripts and Azure Cognitive Services, I focus on improving
+            system performance and maximizing business value through disciplined
+            execution.
           </p>
           <p>
             You can reach me on{" "}
@@ -151,7 +178,6 @@ export default function Intro() {
           </p>
         </div>
       </div>
-
     </section>
   );
 }
