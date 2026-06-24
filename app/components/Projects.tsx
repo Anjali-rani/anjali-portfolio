@@ -1,11 +1,11 @@
 import Link from "next/link";
+import ProjectThumbnail, { ThumbnailType } from "./ProjectThumbnail";
 
 type Project = {
   title: string;
   description: string;
   tags: string[];
-  liveUrl?: string;
-  image?: string;
+  thumbnail: ThumbnailType;
 };
 
 const projects: Project[] = [
@@ -14,34 +14,45 @@ const projects: Project[] = [
     description:
       "Developed robust regex-based logic and Document Understanding to extract critical financial and transaction data from large volumes of unstructured files.",
     tags: ["UiPath", "Document Understanding", "Regex", "Finance"],
+    thumbnail: "finance",
   },
   {
     title: "Ticket Submission & Approval Pipeline",
     description:
       "Built an end-to-end automated workflow for internal ticket submissions, integrating email notifications and SharePoint tracking to reduce manual response time.",
     tags: ["Power Automate", "SharePoint", "MS Forms", "Outlook"],
+    thumbnail: "workflow",
   },
   {
     title: "E-Bill Insights Dashboard",
     description:
       "Designed a responsive Power Apps interface integrated with Power Automate to present billing data in real-time, enabling faster stakeholder analysis.",
     tags: ["Power Apps", "Power Automate", "SharePoint"],
+    thumbnail: "dashboard",
   },
   {
     title: "Shipping Line Schedule Extraction",
     description:
       "Leveraged OCR and Azure Cognitive Services to extract logistics schedules from PDF attachments and emails, integrating real-time data to prevent delays.",
     tags: ["UiPath", "Azure AI", "OCR", "Logistics"],
+    thumbnail: "logistics",
   },
 ];
 
 const tagColors: Record<string, { bg: string; text: string }> = {
   default: { bg: "rgba(255,255,255,0.06)", text: "rgba(255,255,255,0.65)" },
-  "UiPath": { bg: "rgba(250, 70, 22, 0.15)", text: "#fa4616" }, // UiPath Orange
-  "Power Automate": { bg: "rgba(0, 120, 212, 0.15)", text: "#60a5fa" }, // Microsoft Blue
-  "Power Apps": { bg: "rgba(116, 39, 116, 0.15)", text: "#c084fc" }, // Power Apps Purple
+  "UiPath": { bg: "rgba(250, 70, 22, 0.15)", text: "#fa4616" },
+  "Power Automate": { bg: "rgba(0, 120, 212, 0.15)", text: "#60a5fa" },
+  "Power Apps": { bg: "rgba(116, 39, 116, 0.15)", text: "#c084fc" },
   "Azure AI": { bg: "rgba(0, 138, 215, 0.15)", text: "#38bdf8" },
   "SharePoint": { bg: "rgba(3, 131, 135, 0.15)", text: "#2dd4bf" },
+  "Document Understanding": { bg: "rgba(34, 197, 94, 0.15)", text: "#86efac" },
+  Regex: { bg: "rgba(234, 179, 8, 0.15)", text: "#fde047" },
+  Finance: { bg: "rgba(99, 102, 241, 0.15)", text: "#a5b4fc" },
+  "MS Forms": { bg: "rgba(0, 120, 212, 0.12)", text: "#93c5fd" },
+  Outlook: { bg: "rgba(0, 114, 198, 0.12)", text: "#7dd3fc" },
+  OCR: { bg: "rgba(236, 72, 153, 0.15)", text: "#f472b6" },
+  Logistics: { bg: "rgba(245, 158, 11, 0.15)", text: "#fbbf24" },
 };
 
 function getTagStyle(tag: string) {
@@ -51,16 +62,8 @@ function getTagStyle(tag: string) {
 function ProjectCard({ project }: { project: Project }) {
   return (
     <div className="rounded-xl overflow-hidden flex flex-col border border-white/[0.08] bg-white/[0.02]">
-      <div className="w-full h-32 flex items-center justify-center bg-[#111] border-b border-white/[0.06]">
-        <svg
-          viewBox="0 0 24 24"
-          fill="none"
-          stroke="rgba(255,255,255,0.1)"
-          strokeWidth="1.5"
-          className="w-10 h-10"
-        >
-          <path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5" />
-        </svg>
+      <div className="w-full h-32 overflow-hidden bg-[#111] border-b border-white/[0.06]">
+        <ProjectThumbnail type={project.thumbnail} />
       </div>
 
       <div className="p-4 flex flex-col flex-1 gap-3">
@@ -72,7 +75,7 @@ function ProjectCard({ project }: { project: Project }) {
             </h3>
           </div>
         </div>
-        
+
         <p className="text-xs leading-relaxed flex-1 text-white/55">
           {project.description}
         </p>

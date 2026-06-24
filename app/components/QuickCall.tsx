@@ -87,40 +87,49 @@ export default function QuickCall() {
           >
             Schedule a free 30-minute discovery call to discuss how RPA can save your team hundreds of hours.
           </p>
-          <div className="flex gap-1.5 mb-6">
-            <span
-              className="w-1.5 h-1.5 rounded-full"
-              style={{ backgroundColor: "#2dd4bf" }}
-            ></span>
-            <span
-              className="w-1.5 h-1.5 rounded-full"
-              style={{ backgroundColor: "#38bdf8" }}
-            ></span>
-            <span
-              className="w-1.5 h-1.5 rounded-full"
-              style={{ backgroundColor: "#fb923c" }}
-            ></span>
-          </div>
-          <a
-            href="#"
-            className="flex items-center gap-2 px-6 py-2.5 rounded-lg text-sm font-medium transition-all duration-200 hover:scale-105"
-            style={{
-              backgroundColor: "rgba(255,255,255,0.05)",
-              color: "#fff",
-              border: "1px solid rgba(255,255,255,0.1)",
-            }}
-          >
-            Book a Free Call
-            <svg
-              viewBox="0 0 24 24"
-              fill="none"
-              stroke="#2dd4bf"
-              strokeWidth="2"
-              className="w-4 h-4"
+          <div className="flex flex-col gap-3 w-full">
+            <a
+              href="mailto:anjalirani009@gmail.com"
+              className="flex items-center justify-center gap-2 px-6 py-2.5 rounded-lg text-sm font-medium transition-all duration-200 hover:scale-105"
+              style={{
+                backgroundColor: "rgba(255,255,255,0.05)",
+                color: "#fff",
+                border: "1px solid rgba(255,255,255,0.1)",
+              }}
             >
-              <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z" />
-            </svg>
-          </a>
+              Send an Email
+              <svg
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="#2dd4bf"
+                strokeWidth="2"
+                className="w-4 h-4"
+              >
+                <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z" />
+                <polyline points="22,6 12,13 2,6" />
+              </svg>
+            </a>
+            <a
+              href="https://www.linkedin.com/in/anjali-r-ba399415b"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="flex items-center justify-center gap-2 px-6 py-2.5 rounded-lg text-sm font-medium transition-all duration-200 hover:scale-105"
+              style={{
+                backgroundColor: "rgba(255,255,255,0.05)",
+                color: "#fff",
+                border: "1px solid rgba(255,255,255,0.1)",
+              }}
+            >
+              Connect on LinkedIn
+              <svg
+                viewBox="0 0 24 24"
+                fill="currentColor"
+                className="w-4 h-4 text-[#2dd4bf]"
+              >
+                <path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 01-2.063-2.065 2.064 2.064 0 112.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z" />
+              </svg>
+            </a>
+          </div>
         </div>
       </div>
     </section>
