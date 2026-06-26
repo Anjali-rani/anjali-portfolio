@@ -71,7 +71,7 @@ export default function Intro() {
               </div>
 
               <div className="text-sm text-white/60 font-medium">
-                RPA Developer & Scrum Master
+                Intelligent Automation Developer
               </div>
 
               <div className="flex flex-col gap-1 mt-1.5">
