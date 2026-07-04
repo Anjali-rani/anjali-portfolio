@@ -1,9 +1,9 @@
-import Image from "next/image";
 import Navbar from "./components/Navbar";
 import Intro from "./components/Intro";
+import Experience from "./components/Experience";
 import TechStack from "./components/TechStack";
 import Projects from "./components/Projects";
-import GithubActivity from "./components/GithubActivity";
+import Certifications from "./components/Certifications";
 import RecentBlogs from "./components/RecentBlogs";
 import QuickCall from "./components/QuickCall";
 import Footer from "./components/Footer";
@@ -17,9 +17,10 @@ export default function Home() {
       <Navbar />
       <div className="flex flex-col gap-4 pb-10">
         <Intro />
+        <Experience />
         <TechStack />
         <Projects />
-        <GithubActivity />
+        <Certifications />
         <RecentBlogs />
         <QuickCall />
       </div>

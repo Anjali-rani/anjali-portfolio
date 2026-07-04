@@ -31,13 +31,6 @@ export default function Footer() {
           >
             Projects
           </Link>
-          <Link
-            href="/sitemap"
-            className="transition-colors hover:text-white"
-            style={{ color: "rgba(255,255,255,0.5)" }}
-          >
-            Sitemap
-          </Link>
           <a
             href="mailto:anjalirani009@gmail.com"
             className="transition-colors hover:text-white"
@@ -48,7 +41,7 @@ export default function Footer() {
         </div>
         <div className="flex sm:justify-end gap-4">
           <a
-            href="https://linkedin.com/in/anjali-rani"
+            href="https://www.linkedin.com/in/anjali-r-ba399415b"
             target="_blank"
             rel="noopener noreferrer"
             style={{ color: "rgba(255,255,255,0.5)" }}
@@ -59,7 +52,7 @@ export default function Footer() {
             </svg>
           </a>
           <a
-            href="https://youtube.com/"
+            href="https://www.youtube.com/@roboticprocessautomation7129"
             target="_blank"
             rel="noopener noreferrer"
             style={{ color: "rgba(255,255,255,0.5)" }}

@@ -1,65 +1,35 @@
+import Image from "next/image";
 import Link from "next/link";
 
-type Blog = {
+type Video = {
+  id: string;
   title: string;
-  description: string;
-  date: string;
-  readTime: string;
-  tags: string[];
-  image: string;
-  url: string;
+  published: string;
+  views: string;
 };
 
-const blogs: Blog[] = [
+const recentVideos: Video[] = [
   {
-    title: "Why Delivery Apps Stop Trusting Google Maps (And Build Their Own)",
-    description:
-      "Why delivery companies eventually build a routing intelligence layer on top of map data, using fleet GPS, delivery outcomes, manual corrections, and vehicle-...",
-    date: "June 7, 2026",
-    readTime: "10 min read",
-    tags: ["System Design", "Maps", "Routing", "Logistics", "Go"],
-    image: "/zomato-cover.jpg",
-    url: "#",
+    id: "Uiz8mLmORCk",
+    title: "Power Automate Cloud: Upload documents to SharePoint and display attachments | workflow Guide",
+    published: "7 months ago",
+    views: "36",
   },
   {
-    title:
-      "How PhonePe Built Clockwork: A Distributed Scheduler for Billions of Delayed Jobs",
-    description:
-      "A system design breakdown of PhonePe Clockwork: durable delayed jobs, HBase scanning, ZooKeeper partition ownership, RabbitMQ buffering, retries, DLQs,...",
-    date: "May 30, 2026",
-    readTime: "13 min read",
-    tags: [
-      "System Design",
-      "Distributed Systems",
-      "Backend",
-      "Schedulers",
-      "PhonePe",
-    ],
-    image: "/phonepe-cover.jpg",
-    url: "#",
+    id: "w9DdmeXu3eo",
+    title: "UiPath + ChatGPT Integration | Automate Workflows with AI",
+    published: "1 year ago",
+    views: "325",
   },
 ];
-
-const tagColors: Record<string, { bg: string; text: string }> = {
-  default: { bg: "rgba(255,255,255,0.06)", text: "rgba(255,255,255,0.65)" },
-  "System Design": { bg: "rgba(20, 184, 166, 0.15)", text: "#2dd4bf" },
-  Maps: { bg: "rgba(168, 85, 247, 0.15)", text: "#c084fc" },
-  Routing: { bg: "rgba(59, 130, 246, 0.15)", text: "#60a5fa" },
-  Logistics: { bg: "rgba(236, 72, 153, 0.15)", text: "#f472b6" },
-  Go: { bg: "rgba(52, 211, 153, 0.15)", text: "#34d399" },
-};
-
-function getTagStyle(tag: string) {
-  return tagColors[tag] || tagColors.default;
-}
 
 export default function RecentBlogs() {
   return (
     <section className="max-w-4xl w-full mx-auto px-4 py-10">
       <div className="flex items-end justify-between mb-6">
         <div>
-          <h2 className="text-xl font-semibold text-white">Recent Blogs</h2>
-          <p className="text-sm mt-1 text-white/40">Thoughts & learnings</p>
+          <h2 className="text-xl font-semibold text-white">Recent Videos</h2>
+          <p className="text-sm mt-1 text-white/40">Tutorials & walkthroughs</p>
         </div>
         <Link
           href="/blogs"
@@ -79,71 +49,46 @@ export default function RecentBlogs() {
       </div>
 
       <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
-        {blogs.map((blog) => (
-          <div
-            key={blog.title}
-            className="rounded-xl overflow-hidden flex flex-col border border-white/[0.08] bg-white/[0.02] transition-transform duration-200 hover:-translate-y-1"
+        {recentVideos.map((video) => (
+          <a
+            key={video.id}
+            href={`https://www.youtube.com/watch?v=${video.id}`}
+            target="_blank"
+            rel="noopener noreferrer"
+            className="group rounded-xl overflow-hidden flex flex-col border border-white/[0.08] bg-white/[0.02] hover:bg-white/[0.04] transition-all duration-200"
           >
-            <div className="w-full h-40 relative bg-[#111]">
-              <img
-                src={blog.image}
-                alt={blog.title}
-                className="w-full h-full object-cover"
+            <div className="relative w-full h-40 bg-[#111] overflow-hidden">
+              <Image
+                src={`https://img.youtube.com/vi/${video.id}/mqdefault.jpg`}
+                alt={video.title}
+                fill
+                className="object-cover transition-transform duration-300 group-hover:scale-105"
+                sizes="(max-width: 768px) 100vw, 50vw"
               />
-              <div className="absolute bottom-2 left-2 flex flex-wrap gap-1.5">
-                {blog.tags.map((tag) => {
-                  const style = getTagStyle(tag);
-                  return (
-                    <span
-                      key={tag}
-                      className="text-[10px] px-2 py-0.5 rounded backdrop-blur-sm whitespace-nowrap"
-                      style={{ backgroundColor: style.bg, color: style.text }}
-                    >
-                      {tag}
-                    </span>
-                  );
-                })}
+              <div className="absolute inset-0 bg-black/20 group-hover:bg-black/10 transition-colors" />
+              <div className="absolute inset-0 flex items-center justify-center opacity-0 group-hover:opacity-100 transition-opacity">
+                <div className="w-12 h-12 rounded-full bg-red-600 flex items-center justify-center shadow-lg">
+                  <svg viewBox="0 0 24 24" fill="white" className="w-5 h-5 ml-0.5">
+                    <path d="M8 5v14l11-7z" />
+                  </svg>
+                </div>
               </div>
             </div>
             <div className="p-4 flex flex-col flex-1 gap-2">
-              <h3 className="text-sm font-semibold leading-snug text-white hover:text-blue-400 transition-colors cursor-pointer">
-                {blog.title}
+              <h3 className="text-sm font-semibold leading-snug text-white group-hover:text-red-400 transition-colors">
+                {video.title}
               </h3>
-              <p className="text-xs leading-relaxed flex-1 text-white/55">
-                {blog.description}
-              </p>
-              <div className="flex items-center gap-3 mt-2 text-[11px] text-white/40">
-                <span className="flex items-center gap-1.5">
-                  <svg
-                    viewBox="0 0 24 24"
-                    fill="none"
-                    stroke="currentColor"
-                    strokeWidth="2"
-                    className="w-3 h-3"
-                  >
-                    <rect x="3" y="4" width="18" height="18" rx="2" ry="2" />
-                    <line x1="16" y1="2" x2="16" y2="6" />
-                    <line x1="8" y1="2" x2="8" y2="6" />
-                    <line x1="3" y1="10" x2="21" y2="10" />
+              <div className="flex items-center gap-3 mt-auto text-[11px] text-white/40">
+                <span className="flex items-center gap-1">
+                  <svg viewBox="0 0 24 24" fill="currentColor" className="w-3 h-3">
+                    <path d="M12 4.5C7 4.5 2.73 7.61 1 12c1.73 4.39 6 7.5 11 7.5s9.27-3.11 11-7.5c-1.73-4.39-6-7.5-11-7.5zM12 17c-2.76 0-5-2.24-5-5s2.24-5 5-5 5 2.24 5 5-2.24 5-5 5zm0-8c-1.66 0-3 1.34-3 3s1.34 3 3 3 3-1.34 3-3-1.34-3-3-3z" />
                   </svg>
-                  {blog.date}
+                  {video.views} views
                 </span>
-                <span className="flex items-center gap-1.5">
-                  <svg
-                    viewBox="0 0 24 24"
-                    fill="none"
-                    stroke="currentColor"
-                    strokeWidth="2"
-                    className="w-3 h-3"
-                  >
-                    <circle cx="12" cy="12" r="10" />
-                    <polyline points="12 6 12 12 16 14" />
-                  </svg>
-                  {blog.readTime}
-                </span>
+                <span>{video.published}</span>
               </div>
             </div>
-          </div>
+          </a>
         ))}
       </div>
     </section>
