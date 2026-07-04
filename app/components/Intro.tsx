@@ -148,34 +148,32 @@ export default function Intro() {
             <span>🇮🇳</span> Pune, Maharashtra.
           </p>
           <p>
-            I build scalable automation solutions and lead Agile teams to drive
-            operational efficiency. From{" "}
-            <strong className="text-white font-semibold">
-              UiPath and Power Automate
-            </strong>{" "}
-            to Python scripts and Azure Cognitive Services, I focus on improving
-            system performance and maximizing business value through disciplined
-            execution.
-          </p>
-          <p>
-            You can reach me on{" "}
-            <a
-              href="https://www.linkedin.com/in/anjali-r-ba399415b"
-              target="_blank"
-              rel="noopener noreferrer"
-              className="text-white hover:underline transition-colors"
-            >
-              <strong className="font-semibold">LinkedIn</strong>
-            </a>{" "}
-            or via{" "}
-            <a
-              href="mailto:anjalirani009@gmail.com"
-              className="text-white hover:underline transition-colors"
-            >
-              <strong className="font-semibold">Email</strong>
-            </a>
-            .
-          </p>
+  I architect scalable enterprise workflows and lead cross-functional Agile teams to drive
+  operational efficiency. From{" "}
+  <strong className="text-white font-semibold">
+    UiPath, Power Automate, and Agentic AI
+  </strong>{" "}
+  to Python scripts, Azure Cognitive Services, and advanced VBA/Macros, I focus on maximizing
+  business value, streamlining delivery models, and eliminating processing bottlenecks.
+</p>
+<p>
+  You can reach me on{" "}
+  <a
+    href="https://www.linkedin.com/in/anjali-r-ba399415b"
+    target="_blank"
+    rel="noopener noreferrer"
+    className="text-white hover:underline transition-colors"
+  >
+    <strong className="font-semibold">LinkedIn</strong>
+  </a>{" "}
+  or via{" "}
+  <a
+    href="mailto:anjalirani009@gmail.com"
+    className="text-white hover:underline transition-colors"
+  >
+    <strong className="font-semibold">Email</strong>
+  </a>
+</p>
         </div>
       </div>
     </section>
